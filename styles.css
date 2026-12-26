@@ -50,7 +50,7 @@
 
     /* Content column: about 70% of the window, floored so small screens stay
        near full width and ceilinged so huge monitors don't get 200-character
-       lines. The home page overrides both of these below. */
+       lines. The home page overrides --content-max below. */
     --content-max: min(max(70%, 60rem), 100rem);
     --measure: none;
     --gutter: clamp(1rem, 4vw, 2rem);
@@ -62,10 +62,9 @@
 }
 
 /* The home page is a card grid and a five-column schedule, both tuned to a
-   fixed column, so it keeps the narrower width and caps its own line length. */
+   fixed column, so it keeps the narrower width. */
 body.home {
     --content-max: 70rem;
-    --measure: 78ch;
 }
 
 /* ==========================================================================
@@ -217,6 +216,11 @@ h3 {
 h4 {
     font-size: 1.05rem;
     color: var(--rose-300);
+}
+
+/* Balanced wrapping suits centered headings; left-aligned ones fill the line. */
+:is(h2, h3, h4):not(.centered, .centered *) {
+    text-wrap: wrap;
 }
 
 /* A thin accent rule reads as structure without shouting in red. */
@@ -696,6 +700,49 @@ header .subtitle {
     background:
         radial-gradient(40rem 16rem at 50% -60%, rgba(153, 39, 74, 0.3), transparent 70%),
         linear-gradient(180deg, rgba(64, 16, 31, 0.5), rgba(19, 16, 21, 0.82));
+}
+
+/* The call for monitors: the one card on the home page that should glow. */
+.spotlight .info-box {
+    padding: clamp(1.75rem, 4vw, 3rem);
+    text-align: center;
+    border-color: rgba(248, 28, 34, 0.6);
+    border-radius: var(--radius-lg);
+    background:
+        radial-gradient(45rem 20rem at 50% -20%, rgba(248, 28, 34, 0.3), transparent 70%),
+        linear-gradient(180deg, rgba(64, 16, 31, 0.85), rgba(19, 16, 21, 0.92));
+    box-shadow: 0 0 0 5px rgba(248, 28, 34, 0.1), 0 0 55px -10px rgba(248, 28, 34, 0.5);
+}
+
+.spotlight h2 {
+    margin: 0 0 var(--space-sm);
+    font-size: clamp(1.6rem, 1.2rem + 1.7vw, 2.4rem);
+    text-wrap: balance;
+}
+
+.spotlight p {
+    max-width: 80ch;
+    margin-inline: auto;
+    text-wrap: balance;
+}
+
+.spotlight .button-tier {
+    align-items: center;
+}
+
+.spotlight .primary {
+    padding: 0.9rem 1.8rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    background: linear-gradient(180deg, #dc1a20, #a81019);
+    border-color: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 26px -8px rgba(248, 28, 34, 0.8);
+}
+
+.spotlight .secondary {
+    background: transparent;
+    border-color: var(--line-strong);
+    box-shadow: none;
 }
 
 .escalation-box h3 {

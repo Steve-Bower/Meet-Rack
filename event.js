@@ -17,6 +17,12 @@ window.EVENT = {
     channelName: "Meet Rack Channel"
   },
 
+  monitorDiscord: {
+    // Discord server for Meet Rack monitors, linked from the Monitor Guide.
+    serverName: "Meet Rack Monitor Discord Server - WF 2027 Channel",
+    channelUrl: "https://discord.com/channels/1332096983711879208/1586309221664952421"
+  },
+
   fetlife: {
     // Fetlife link for this specific Meet Rack Event.
     eventUrl: "https://fetlife.com/events/2026/10/24/the-meet-rack-meet-locker-opmyir"
