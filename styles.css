@@ -457,6 +457,11 @@ header .subtitle {
     white-space: nowrap;
 }
 
+/* The buttons' wine is too dark to read as text, so this is its lighter rose. */
+.hero-event {
+    color: var(--rose-400);
+}
+
 .hero-content {
     max-width: 88ch;
     margin-inline: auto;
@@ -474,8 +479,17 @@ header .subtitle {
     margin-bottom: 0;
 }
 
+/* Regular weight here so the bold event name stands out. */
 .hero-content .highlight {
     margin-top: var(--space-sm);
+    font-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
+    font-weight: 400;
+    line-height: 1.45;
+    text-wrap: balance;
+}
+
+.hero-content .highlight strong {
+    font-weight: 700;
 }
 
 /* ==========================================================================

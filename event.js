@@ -1,9 +1,9 @@
 window.EVENT = {
-  name: "Winter Fire",
+  name: "Winter Fire:",
   year: 2026,
   fullName: "Dark Odyssey: Winter Fire",
   day: "Saturday",
-  heroTagline: "The Meet Rack:",
+  heroTagline: "The Meet Rack",
   heroTaglineAccent: "Sizzling Hot!",
   siteUrl: "https://meet-rack.com",
 
