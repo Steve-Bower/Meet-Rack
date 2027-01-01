@@ -744,13 +744,17 @@ header .subtitle {
     align-items: center;
 }
 
-.spotlight .primary {
+.nav-button.primary {
     padding: 0.9rem 1.8rem;
     font-size: 1.1rem;
     font-weight: 700;
     background: linear-gradient(180deg, #dc1a20, #a81019);
     border-color: rgba(255, 255, 255, 0.25);
     box-shadow: 0 8px 26px -8px rgba(248, 28, 34, 0.8);
+}
+
+.nav-button.primary:hover {
+    background: linear-gradient(180deg, #e8242a, #b8141c);
 }
 
 .spotlight .secondary {
